@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Denys Mogyliuk — CV</title>
+    <style>
+      @font-face {
+        font-family: 'Neue Machina';
+        src: url('../public/fonts/neue-machina.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        src: url('../public/fonts/jetbrains-mono.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * { box-sizing: border-box; }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #fff;
+        color: #2a2a2a;
+        font-family: 'Neue Machina', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 9.4px;
+        line-height: 1.38;
+      }
+
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 62mm;
+        background: #2c2c2c;
+        color: #f3f3f3;
+        padding: 14mm 7mm 10mm;
+      }
+
+      .photo {
+        display: block;
+        width: 38mm;
+        height: 38mm;
+        margin: 0 auto 8mm;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center 18%;
+        background: #111;
+      }
+
+      .side-title {
+        margin: 0 0 3.5mm;
+        padding-bottom: 1.6mm;
+        border-bottom: 0.4px solid rgba(255, 255, 255, 0.55);
+        font-size: 13px;
+        font-weight: 400;
+        letter-spacing: 0.01em;
+      }
+
+      .contacts {
+        margin: 0 0 7mm;
+        padding: 0;
+        list-style: none;
+      }
+
+      .contacts li {
+        margin: 0 0 2.2mm;
+        font-size: 8px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+      }
+
+      .contacts a {
+        color: #fff;
+        text-decoration: underline;
+        text-underline-offset: 1.5px;
+      }
+
+      .skill-group {
+        margin: 0 0 2.6mm;
+      }
+
+      .skill-group strong {
+        font-weight: 400;
+      }
+
+      .skills {
+        margin: 0 0 7mm;
+        font-size: 8px;
+        line-height: 1.35;
+        color: #ececec;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+      }
+
+      .plain {
+        margin: 0 0 7mm;
+        padding: 0;
+        list-style: none;
+        font-size: 8.4px;
+        line-height: 1.4;
+      }
+
+      .plain li { margin: 0 0 1.4mm; }
+
+      main {
+        margin-left: 62mm;
+        padding: 13mm 11mm 12mm 10mm;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+        font-weight: 400;
+      }
+
+      .role {
+        margin: 2.2mm 0 3.2mm;
+        font-family: 'JetBrains Mono', ui-monospace, monospace;
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        color: #6a6a6a;
+      }
+
+      .summary {
+        margin: 0 0 6mm;
+        color: #555;
+        font-size: 9.3px;
+        line-height: 1.42;
+      }
+
+      h2 {
+        margin: 0 0 4.5mm;
+        padding-bottom: 1.6mm;
+        border-bottom: 0.6px solid #cfcfcf;
+        font-size: 16px;
+        font-weight: 400;
+      }
+
+      .job { margin: 0 0 5.4mm; break-inside: avoid; }
+
+      .company {
+        margin: 0 0 1.4mm;
+        font-family: 'JetBrains Mono', ui-monospace, monospace;
+        font-size: 13.5px;
+        letter-spacing: 0.16em;
+        font-weight: 400;
+      }
+
+      .meta {
+        margin: 0 0 1.6mm;
+        font-size: 9px;
+      }
+
+      .meta strong { font-weight: 400; }
+
+      .block-label {
+        margin: 1.8mm 0 1mm;
+        font-size: 9.2px;
+      }
+
+      ul.impact {
+        margin: 0 0 1.6mm;
+        padding: 0 0 0 4.2mm;
+      }
+
+      ul.impact li { margin: 0 0 1mm; }
+
+      .project {
+        margin: 0 0 2.4mm;
+      }
+
+      .project-name {
+        margin: 0 0 0.6mm;
+        font-size: 9.3px;
+      }
+
+      p { margin: 0; }
+    </style>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <img class="photo" src="../public/denys.webp" alt="Denys Mogyliuk" />
+
+      <h2 class="side-title">Contacts</h2>
+      <ul class="contacts">
+        <li><a href="mailto:denysmogyliuk@gmail.com">denysmogyliuk@gmail.com</a></li>
+        <li><a href="https://t.me/DenysMogyliuk">@DenysMogyliuk</a></li>
+        <li><a href="https://denysmogyliuk.github.io">denysmogyliuk.github.io</a></li>
+        <li><a href="https://github.com/DenysMogyliuk">github.com/DenysMogyliuk</a></li>
+        <li><a href="https://www.linkedin.com/in/denis-moghiliuc">in/denis-moghiliuc</a></li>
+      </ul>
+
+      <h2 class="side-title">Skills</h2>
+      <div class="skills">
+        <p class="skill-group"><strong>AI Architecture:</strong> Claude Code, Cursor, MCP, AGENTS.md, agent skills, multi-agent review, CI quality gates</p>
+        <p class="skill-group"><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3</p>
+        <p class="skill-group"><strong>Backend:</strong> Node.js, NestJS, Medusa, PostgreSQL, Railway, AWS S3, REST API, Stripe</p>
+        <p class="skill-group"><strong>Messaging:</strong> Iterable</p>
+        <p class="skill-group"><strong>Styling &amp; UI:</strong> Tailwind CSS, Sass/SCSS, CSS Modules, Material UI, Bootstrap</p>
+        <p class="skill-group"><strong>State &amp; Data:</strong> TanStack Query, Zustand, Redux, Axios</p>
+        <p class="skill-group"><strong>Performance:</strong> SSR, React Server Components, Code Splitting, Web Vitals, Rendering Optimization, WebAssembly, WebGPU</p>
+        <p class="skill-group"><strong>Real-time:</strong> WebSocket, Socket.IO, SSE, WebRTC</p>
+        <p class="skill-group"><strong>Testing:</strong> Jest, React Testing Library, Playwright</p>
+        <p class="skill-group"><strong>Observability:</strong> Sentry, Google&nbsp;Analytics, Hotjar</p>
+        <p class="skill-group"><strong>DevOps:</strong> Docker, CI/CD, GitHub Actions, Git, Vite, Webpack</p>
+      </div>
+
+      <h2 class="side-title">Languages</h2>
+      <ul class="plain">
+        <li>English — Upper-Intermediate (B2)</li>
+        <li>Ukrainian — native</li>
+      </ul>
+
+      <h2 class="side-title">Education</h2>
+      <ul class="plain">
+        <li>2013 Odessa National Polytechnic University</li>
+        <li>HTML Academy</li>
+      </ul>
+    </aside>
+
+    <main>
+      <h1>Denys Mogyliuk</h1>
+      <p class="role">Front-end engineer</p>
+      <p class="summary">
+        I own products from the first idea to release. I bring the implementation ideas, take the decisions,
+        and stay with the work until it ships — the screen, and the pricing, payments, and APIs when the feature needs them.
+        I write most of the code with AI agents. The merge, the release, and anything that moves money stay with me.
+        I am also interested in electronics: designing, building, and programming electronic devices.
+      </p>
+
+      <h2>Experience</h2>
+
+      <section class="job">
+        <h3 class="company">Skylum</h3>
+        <p class="meta"><strong>Position:</strong> Frontend engineer<br /><strong>Duration:</strong> 6.2026 – current time</p>
+
+        <div class="project">
+          <p class="project-name"><strong>Luminar Printing.</strong> Print ordering inside Luminar. I owned it from the working idea to production, frontend and backend.</p>
+          <ul class="impact">
+            <li>Opened print sales in 230+ countries, in 23 languages, with local pricing.</li>
+            <li>Checkout checks the price before payment, so a wrong amount cannot be charged.</li>
+            <li>Made the catalog and checkout fast enough to sell: photo previews dropped from about 31 seconds to about 3, and a large order pays in one or two requests.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <p class="project-name"><strong>Luminar Community.</strong> Photographers publish before/after photos with the edits that made them. I owned the frontend from the first idea to the first production accounts in two months.</p>
+          <ul class="impact">
+            <li>Delivered one Community frontend embedded in the web editor and Luminar Neo, and exposed as public post URLs.</li>
+            <li>A shared post is a normal page, so links and previews work outside the app.</li>
+            <li>Kept the feed usable as it grows, including on Safari.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <p class="project-name"><strong>Luminar in the browser.</strong> I worked with WebAssembly and WebGPU, and built the shared base Community runs on.</p>
+          <ul class="impact">
+            <li>Gave the editor and Community one design system, so the second product could ship without copying the UI.</li>
+            <li>Fixed sign-in on skylum.com so people land in the editor instead of bouncing back to login.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <p class="project-name"><strong>AI workflow.</strong> Most of the code is written with AI agents. I own the decisions, the release, and anything that moves money.</p>
+          <ul class="impact">
+            <li>Agents work from the project rules and the knowledge base.</li>
+            <li>A finding gets reproduced before it ships. Merge and release stay with me.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="job">
+        <h3 class="company">Niko Technologies</h3>
+        <p class="meta"><strong>Position:</strong> Front-end developer<br /><strong>Duration:</strong> 11.2025 – 6.2026</p>
+        <p class="block-label"><strong>Description:</strong> Three product lines at once: e-commerce, an AI content generator, and an e-learning platform. Mostly frontend architecture, with NestJS on the backend.</p>
+        <p class="block-label"><strong>Impact:</strong></p>
+        <ul class="impact">
+          <li>Set up the frontend structure for all three products from scratch — clear boundaries, shared utilities, zero copy-paste between teams.</li>
+          <li>Cut API overhead by ~40% and sped up rendering by ~30% with TanStack Query and route-level code splitting.</li>
+          <li>Built the AI generation UI start to finish: prompt editor, generation history, preview, and export.</li>
+          <li>Wrote NestJS services for the backend: REST endpoints, business logic, and data contracts shared with the frontend.</li>
+          <li>Brought Cursor AI into the team workflow — shaved ~20% off delivery time without touching code review standards.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <h3 class="company">Corpsoft</h3>
+        <p class="meta"><strong>Position:</strong> Web developer<br /><strong>Duration:</strong> 4.2024 – 11.2025</p>
+        <p class="block-label"><strong>Description:</strong> Language products with live speaking practice, plus an equipment platform for an Olympic Games commission.</p>
+        <p class="block-label"><strong>Impact:</strong></p>
+        <ul class="impact">
+          <li>Built the frontend on Next.js 15 with SSR and Server Components.</li>
+          <li>Shipped WebRTC speaking rooms and WebSocket multi-user sessions for group learning.</li>
+          <li>Set up i18n and built an admin dashboard with role-based access.</li>
+          <li>Built an equipment dashboard and the billing module for rentals and additional services.</li>
+          <li>Implemented teacher booking, lesson scheduling, and location search for a travel-learning product.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <h3 class="company">Memcrab</h3>
+        <p class="meta"><strong>Position:</strong> Front-end developer<br /><strong>Duration:</strong> 2.2022 – 4.2024</p>
+        <p class="block-label"><strong>Description:</strong> Sportswear e-commerce with 10M+ daily active users. Big catalog, high traffic, and a lot of moving parts on the frontend.</p>
+        <p class="block-label"><strong>Impact:</strong></p>
+        <ul class="impact">
+          <li>Built the SPA from the ground up — routing, UI components, forms, product flows.</li>
+          <li>Wired up Google&nbsp;Analytics to track funnels, conversions, and where users drop off.</li>
+          <li>Used Hotjar to spot friction in browsing and checkout, then fixed what mattered.</li>
+          <li>Set up Sentry and frontend logging — made production debugging much less painful.</li>
+          <li>Tightened up key e-commerce flows and cut perceived load time by ~30%.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <h3 class="company">Progressio agency</h3>
+        <p class="meta"><strong>Position:</strong> Front-end developer<br /><strong>Duration:</strong> 7.2019 – 2.2022</p>
+        <p class="block-label"><strong>Description:</strong> Agency work across different clients and domains, including a sports manager simulator and data-heavy apps.</p>
+        <p class="block-label"><strong>Impact:</strong></p>
+        <ul class="impact">
+          <li>Took projects from blank repo to production: architecture, development, release, follow-up.</li>
+          <li>Built frontend structures other developers could pick up and extend without a long onboarding.</li>
+          <li>Reworked data-heavy UX flows where clients were losing users in critical steps.</li>
+          <li>Worked closely with designers to keep decisions consistent across products.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
