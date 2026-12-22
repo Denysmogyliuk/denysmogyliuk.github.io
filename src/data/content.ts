@@ -68,8 +68,9 @@ export const experience: Job[] = [
       // },
       {
         summary:
-          'Luminar in the browser, and the shared base under it. Community needed the editor’s design, but the editor’s isolation headers can’t host a second app. I set up a monorepo and extracted the design system.',
+          'Luminar in the browser. I worked with WebAssembly, shared memory, and WebGPU in the editor, and set up the shared base under it. Community needed the editor’s design, but the editor’s isolation headers can’t host a second app. I set up a monorepo and extracted the design system.',
         highlights: [
+          'Worked with WebAssembly, shared memory, and WebGPU in the browser editor.',
           'Moved 1,437 files into the editor app in one commit, history intact, dependency versions unchanged. CI fails if a merge puts files back where they were.',
           'Pulled 40 components, 161 icons, and the design tokens into a shared package. UI that knows about the editor stayed in the editor. Lint rules keep the package and the apps on their own side of the line.',
           'Shared the side navigation and the 23-language catalog. Community writes translation keys only in its own section.',
@@ -212,7 +213,7 @@ export const skills: SkillGroup[] = [
   { title: 'Messaging', items: ['Iterable'] },
   { title: 'Styling & UI', items: ['Tailwind CSS', 'Bootstrap', 'Material UI'] },
   { title: 'State & Data Layer', items: ['TanStack Query', 'Zustand', 'Redux'] },
-  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization', 'WebAssembly'] },
+  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization', 'WebAssembly', 'Shared memory', 'WebGPU'] },
   { title: 'Real-time Systems', items: ['WebSocket', 'WebRTC'] },
   { title: 'Testing', items: ['Jest', 'React Testing Library', 'Playwright'] },
   { title: 'DevOps & Tooling', items: ['Docker', 'CI/CD', 'Vite', 'Webpack'] },
@@ -260,8 +261,8 @@ export const projects: Project[] = [
   },
   {
     name: 'Luminar on Web',
-    url: 'https://skylum.com/luminar-web',
-    description: 'Luminar in the browser. I set up the shared base and the editor shell that Community runs on.',
+    url: 'https://luminar.skylum.com/home',
+    description: 'Luminar in the browser. I worked with WebAssembly, shared memory, and WebGPU in the editor, and set up the shared base that Community runs on.',
     image: '/projects/luminar-web.webp',
   },
   {
