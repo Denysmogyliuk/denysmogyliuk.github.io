@@ -33,7 +33,7 @@ export const experience: Job[] = [
     projects: [
       {
         summary:
-          'Print ordering inside Luminar. I owned it from the working idea to production and wrote the frontend and the backend. Checkout runs on Stripe, paid orders go to the print vendor, and order messages go through Iterable.',
+          'Print ordering inside Luminar. I owned it from the working idea to production, frontend and backend. People choose a print, pay, and a lab ships it.',
         highlights: [
           'Opened print sales in 230+ countries, in 23 languages, with local pricing.',
           'Checkout checks the price before payment, so a wrong amount cannot be charged.',
@@ -195,15 +195,16 @@ export const skills: SkillGroup[] = [
       'MCP',
     ],
   },
-  { title: 'Frontend Architecture', items: ['React', 'Next.js', 'TypeScript', 'JavaScript (ES6+)'] },
-  { title: 'Backend', items: ['NestJS', 'Medusa', 'PostgreSQL', 'Railway', 'AWS S3', 'REST API', 'Stripe'] },
+  { title: 'Frontend Architecture', items: ['React', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3'] },
+  { title: 'Backend', items: ['Node.js', 'NestJS', 'Medusa', 'PostgreSQL', 'Railway', 'AWS S3', 'REST API', 'Stripe'] },
   { title: 'Messaging', items: ['Iterable'] },
-  { title: 'Styling & UI', items: ['Tailwind CSS', 'Bootstrap', 'Material UI'] },
-  { title: 'State & Data Layer', items: ['TanStack Query', 'Zustand', 'Redux'] },
-  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization', 'WebAssembly', 'WebGPU'] },
-  { title: 'Real-time Systems', items: ['WebSocket', 'WebRTC'] },
+  { title: 'Styling & UI', items: ['Tailwind CSS', 'Sass/SCSS', 'CSS Modules', 'Bootstrap', 'Material UI'] },
+  { title: 'State & Data Layer', items: ['TanStack Query', 'Zustand', 'Redux', 'Axios'] },
+  { title: 'Performance & Scalability', items: ['SSR', 'React Server Components', 'Code Splitting', 'Rendering Optimization', 'Web Vitals', 'WebAssembly', 'WebGPU'] },
+  { title: 'Real-time Systems', items: ['WebSocket', 'Socket.IO', 'WebRTC'] },
   { title: 'Testing', items: ['Jest', 'React Testing Library', 'Playwright'] },
-  { title: 'DevOps & Tooling', items: ['Docker', 'CI/CD', 'Vite', 'Webpack'] },
+  { title: 'Observability', items: ['Sentry', 'Google Analytics', 'Hotjar'] },
+  { title: 'DevOps & Tooling', items: ['Docker', 'CI/CD', 'GitHub Actions', 'Git', 'Vite', 'Webpack'] },
 ]
 
 export const languages = ['English — Upper-Intermediate (B2)']
@@ -237,7 +238,7 @@ export const projects: Project[] = [
   {
     name: 'Luminar Printing',
     url: 'https://skylum.com/luminar/photo-printing',
-    description: 'An order starts in Luminar and ends at a print vendor. I owned it from the product idea to a live flow and wrote the backend: Stripe checkout, the vendor handoff, and Iterable messages.',
+    description: 'An order starts in Luminar and ends at a print lab. I owned it from the product idea to a live flow: setup, checkout, country pricing, and payment.',
     image: '/projects/luminar-printing.webp',
   },
   {
