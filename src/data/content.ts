@@ -5,12 +5,11 @@ export const profile = {
   greeting: 'Hi, my name is',
   tagline: 'I’m a frontend engineer in love with the Web, electronics, bicycles, and music.',
   intro:
-    'I build and ship frontend for products used by 10M+ people every day. Right now ' +
-    'that’s Skylum: in-browser photo AI, print ordering inside Luminar, and a photographer ' +
-    'community that runs in the web editor and the desktop app. When a feature needs an owner ' +
-    'past the screen, I take the backend too — pricing, payments, and the APIs behind them. ' +
-    'I write most of the code with AI agents and own every decision and every merge. ' +
-    'I move fast, but never at the cost of long-term code quality.',
+    'I own products from the first idea to release. At Skylum that is Luminar Community ' +
+    'and print ordering inside Luminar: I bring the implementation ideas, take the decisions, ' +
+    'and stay with the work until it ships — the screen, and the pricing, payments, and APIs behind it. ' +
+    'Community runs in the web editor and the desktop app. Printing takes an order from Luminar to a lab. ' +
+    'I write most of the code with AI agents. The merge, the release, and anything that moves money stay with me.',
 } as const
 
 export type ExperienceProject = {
@@ -36,7 +35,7 @@ export const experience: Job[] = [
       {
         summary:
           'Photo printing inside Luminar. People pick a shot, set up a poster, canvas, or frame, pay, and a lab prints and ships it. ' +
-          'I joined a working prototype and took the order flow to production — frontend and backend.',
+          'I owned it from the working idea to production — frontend and backend.',
         highlights: [
           'Shipped catalog, setup, cart, checkout, payment, and order status. Orders go to 230+ countries, in 23 languages, priced in USD and 13 other currencies.',
           'The backend owns the price. The amount on screen is checked against the charge before payment, and a price that looks wrong stops the sale.',
@@ -49,7 +48,7 @@ export const experience: Job[] = [
       {
         summary:
           'Luminar Community — photographers publish before/after photos with the edits that made them, browse a feed, and save work they like. ' +
-          'It runs in the web editor, in Luminar Neo on macOS and Windows, and on public pages. I was the main frontend, from the app shell to the first production accounts in two months.',
+          'It runs in the web editor, in Luminar Neo on macOS and Windows, and on public pages. I owned the frontend, from the first idea to the first production accounts in two months.',
         highlights: [
           'One publish form for the browser and the desktop app, over a versioned bridge. The app uploads the files straight to storage.',
           'Opening a post updates the address and draws it over the feed, with no round trip. A shared link is still a normal server-rendered page, so Back and link previews keep working.',
@@ -58,16 +57,16 @@ export const experience: Job[] = [
           'Built with Claude Code and measured by hand. The first fix for Safari’s stuck image requests cancelled them, and that only worked in Chrome. I sent it back, and the queue came out of that. Bugs like the flickering header and the black screen on opening a post I found by using the app myself.',
         ],
       },
-      {
-        summary:
-          'Enhance AI on skylum.com. A visitor drops in a photo, a model improves it on their own device, and they compare before and after. The photo stays on the device.',
-        highlights: [
-          'Took a finished WebAssembly build and made it the product: loading, a worker, memory, saved results, errors, and the page around it.',
-          'Threaded WASM only runs on an isolated page, and those headers break the rest of the marketing site. Processing lives on its own page, with no third-party scripts — the same path in every browser.',
-          'On iPhone the tab died with no error. The engine reserves about 1 GB, and a second full-size render finished it off. iOS gets a smaller size and one lighter pass, and a mark set before the risky work reports the crash if the tab never comes back.',
-          'A short-lived token ties the result to the person who uploaded it, so signing in on a shared computer shows their photo.',
-        ],
-      },
+      // {
+      //   summary:
+      //     'Enhance AI on skylum.com. A visitor drops in a photo, a model improves it on their own device, and they compare before and after. The photo stays on the device.',
+      //   highlights: [
+      //     'Took a finished WebAssembly build and made it the product: loading, a worker, memory, saved results, errors, and the page around it.',
+      //     'Threaded WASM only runs on an isolated page, and those headers break the rest of the marketing site. Processing lives on its own page, with no third-party scripts — the same path in every browser.',
+      //     'On iPhone the tab died with no error. The engine reserves about 1 GB, and a second full-size render finished it off. iOS gets a smaller size and one lighter pass, and a mark set before the risky work reports the crash if the tab never comes back.',
+      //     'A short-lived token ties the result to the person who uploaded it, so signing in on a shared computer shows their photo.',
+      //   ],
+      // },
       {
         summary:
           'Luminar in the browser, and the shared base under it. Community needed the editor’s design, but the editor’s isolation headers can’t host a second app. I set up a monorepo and extracted the design system.',
@@ -251,13 +250,13 @@ export const projects: Project[] = [
   {
     name: 'Luminar Printing',
     url: 'https://skylum.com/luminar/photo-printing',
-    description: 'Lab prints ordered from inside Luminar. I owned checkout, country pricing, and the path from payment to the print lab.',
+    description: 'Print ordering inside Luminar. I owned it from the product idea to a live lab flow: setup, checkout, country pricing, and payment.',
     image: '/projects/luminar-printing.webp',
   },
   {
     name: 'Luminar Community',
     url: 'https://luminar.skylum.com/community',
-    description: 'Photographers publish before/after photos with the edits that made them. I was the main frontend, from the feed to the public pages.',
+    description: 'Photographers publish before/after photos with the edits that made them. I owned the frontend from the first idea to production, in the web editor and the desktop app.',
     image: '/projects/luminar-community.webp',
   },
   {
