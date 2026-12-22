@@ -37,16 +37,10 @@ npm run preview   # preview the production build
 npm run lint      # eslint
 ```
 
-## Regenerate the CV
+## CV
 
-Edit `assets-src/cv.html`, then print it with Chrome:
-
-```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
-  --headless=new --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf=public/Denys-Mogyliuk-CV.pdf \
-  "file://$PWD/assets-src/cv.html"
-```
+The published résumé is still the previous file, `public/Denys-Mogyliuk-CV.pdf`.
+A draft of the updated CV lives in `assets-src/cv.html` and is not the download on the site.
 
 ## Regenerate the OG image
 
