@@ -201,7 +201,7 @@ export const skills: SkillGroup[] = [
   { title: 'Styling & UI', items: ['Tailwind CSS', 'Sass/SCSS', 'CSS Modules', 'Bootstrap', 'Material UI'] },
   { title: 'State & Data Layer', items: ['TanStack Query', 'Zustand', 'Redux', 'Axios'] },
   { title: 'Performance & Scalability', items: ['SSR', 'React Server Components', 'Code Splitting', 'Rendering Optimization', 'Web Vitals', 'WebAssembly', 'WebGPU'] },
-  { title: 'Real-time Systems', items: ['WebSocket', 'Socket.IO', 'WebRTC'] },
+  { title: 'Real-time Systems', items: ['WebSocket', 'Socket.IO', 'SSE', 'WebRTC'] },
   { title: 'Testing', items: ['Jest', 'React Testing Library', 'Playwright'] },
   { title: 'Observability', items: ['Sentry', 'Google Analytics', 'Hotjar'] },
   { title: 'DevOps & Tooling', items: ['Docker', 'CI/CD', 'GitHub Actions', 'Git', 'Vite', 'Webpack'] },
