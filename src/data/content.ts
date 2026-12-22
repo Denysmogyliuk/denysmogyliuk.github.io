@@ -7,7 +7,8 @@ export const profile = {
   intro:
     'I own products from the first idea to release. I bring the implementation ideas, take the decisions, ' +
     'and stay with the work until it ships — the screen, and the pricing, payments, and APIs when the feature needs them. ' +
-    'I write most of the code with AI agents. The merge, the release, and anything that moves money stay with me.',
+    'I write most of the code with AI agents. The merge, the release, and anything that moves money stay with me. ' +
+    'I am also interested in electronics: designing, building, and programming electronic devices.',
 } as const
 
 export type ExperienceProject = {
