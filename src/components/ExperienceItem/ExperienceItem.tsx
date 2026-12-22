@@ -11,7 +11,7 @@ export function ExperienceItem({ job }: ExperienceItemProps) {
       <div className={styles.heading}>
         <h3 className={styles.company}>{job.company}</h3>
         <p className={styles.meta}>
-          <span className={styles.position}>{job.position}</span>
+          {job.position ? <span className={styles.position}>{job.position}</span> : null}
           <span className={styles.dates}>
             {job.start} — {job.end}
           </span>

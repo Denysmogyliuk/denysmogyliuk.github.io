@@ -18,7 +18,7 @@ export type ExperienceProject = {
 
 export type Job = {
   company: string
-  position: string
+  position?: string
   start: string
   end: string
   projects: ExperienceProject[]
@@ -42,7 +42,7 @@ export const experience: Job[] = [
       },
       {
         summary:
-          'Luminar Community. Photographers publish before/after photos with the edits that made them. Frontend, from the first idea to the first production accounts in two months.',
+          'Luminar Community. Photographers publish before/after photos with the edits that made them. I owned the frontend, from the first idea to the first production accounts in two months.',
         highlights: [
           'Delivered one Community frontend embedded in the web editor and Luminar Neo, and exposed as public post URLs.',
           'A shared post is a normal page, so links and previews work outside the app.',
@@ -79,7 +79,6 @@ export const experience: Job[] = [
   },
   {
     company: 'Niko Technologies',
-    position: 'Front-end developer',
     start: 'Nov 2025',
     end: 'Jun 2026',
     projects: [
@@ -98,7 +97,6 @@ export const experience: Job[] = [
   },
   {
     company: 'Corpsoft',
-    position: 'Web developer',
     start: 'Apr 2024',
     end: 'Nov 2025',
     projects: [
@@ -134,7 +132,6 @@ export const experience: Job[] = [
   },
   {
     company: 'Memcrab',
-    position: 'Front-end developer',
     start: 'Feb 2022',
     end: 'Apr 2024',
     projects: [
@@ -153,7 +150,6 @@ export const experience: Job[] = [
   },
   {
     company: 'Progressio agency',
-    position: 'Front-end developer',
     start: 'Jul 2019',
     end: 'Feb 2022',
     projects: [
@@ -235,13 +231,13 @@ export const projects: Project[] = [
   {
     name: 'Luminar Printing',
     url: 'https://skylum.com/luminar/photo-printing',
-    description: 'An order starts in Luminar and ends at a print lab. I owned it from the product idea to a live flow: setup, checkout, country pricing, and payment.',
+    description: 'Print ordering inside Luminar. Frontend and backend, from the working idea to production. People choose a print, pay, and a lab ships it.',
     image: '/projects/luminar-printing.webp',
   },
   {
     name: 'Luminar Community',
     url: 'https://luminar.skylum.com/community',
-    description: 'Photographers publish before/after photos with the edits that made them. The same frontend runs in the web editor and Luminar Neo. I owned it from the first idea to production.',
+    description: 'Photographers publish before/after photos with the edits that made them. I owned the frontend, from the first idea to the first production accounts in two months. The same frontend runs in the web editor and Luminar Neo.',
     image: '/projects/luminar-community.webp',
   },
   {
