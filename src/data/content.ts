@@ -1,13 +1,13 @@
 export const profile = {
   name: 'Denys Mogyliuk',
-  role: 'Front-end engineer',
+  role: 'Product engineer',
   url: 'https://denysmogyliuk.github.io',
   greeting: 'Hi, my name is',
-  tagline: 'I’m a frontend engineer in love with the Web, electronics, bicycles, and music.',
+  tagline: 'I’m a product engineer in love with the Web, electronics, bicycles, and music.',
   intro:
     'I own products from the first idea to release. I bring the implementation ideas, take the decisions, ' +
-    'and stay with the work until it ships — the screen, and the pricing, payments, and APIs when the feature needs them. ' +
-    'I write most of the code with AI agents. The merge, the release, and anything that moves money stay with me. ' +
+    'and stay with the work until it ships: the screen, and the pricing, payments, and APIs when the feature needs them. ' +
+    'Most of the code is written with AI agents. ' +
     'I am also interested in electronics: designing, building, and programming electronic devices.',
 } as const
 
@@ -33,7 +33,7 @@ export const experience: Job[] = [
     projects: [
       {
         summary:
-          'Print ordering inside Luminar. I owned it from the working idea to production, frontend and backend. People choose a print, pay, and a lab ships it.',
+          'Print ordering inside Luminar. Frontend and backend, from the working idea to production. People choose a print, pay, and a lab ships it.',
         highlights: [
           'Opened print sales in 230+ countries, in 23 languages, with local pricing.',
           'Checkout checks the price before payment, so a wrong amount cannot be charged.',
@@ -42,7 +42,7 @@ export const experience: Job[] = [
       },
       {
         summary:
-          'Luminar Community. Photographers publish before/after photos with the edits that made them. I owned the frontend from the first idea to the first production accounts in two months.',
+          'Luminar Community. Photographers publish before/after photos with the edits that made them. Frontend, from the first idea to the first production accounts in two months.',
         highlights: [
           'Delivered one Community frontend embedded in the web editor and Luminar Neo, and exposed as public post URLs.',
           'A shared post is a normal page, so links and previews work outside the app.',
@@ -61,7 +61,7 @@ export const experience: Job[] = [
       // },
       {
         summary:
-          'Luminar in the browser. I worked with WebAssembly and WebGPU, and built the shared base Community runs on.',
+          'Luminar in the browser. The editor runs on WebAssembly and WebGPU. I built the shared base Community runs on.',
         highlights: [
           'Gave the editor and Community one design system, so the second product could ship without copying the UI.',
           'Fixed sign-in on skylum.com so people land in the editor instead of bouncing back to login.',
@@ -69,38 +69,36 @@ export const experience: Job[] = [
       },
       {
         summary:
-          'Most of the code is written with AI agents. I own the decisions, the release, and anything that moves money.',
+          'AI workflow on Skylum. Agents work from the project rules and the knowledge base.',
         highlights: [
-          'Agents work from the project rules and the knowledge base.',
-          'A finding gets reproduced before it ships. Merge and release stay with me.',
+          'A finding gets reproduced before it ships.',
+          'CI checks boundaries, translations, and secrets before a change can merge.',
         ],
       },
     ],
   },
   {
     company: 'Niko Technologies',
-    position: '',
+    position: 'Front-end developer',
     start: 'Nov 2025',
     end: 'Jun 2026',
     projects: [
       {
         summary:
-          'Three product lines at once: e-commerce, an AI content generator, and an e-learning platform. ' +
-          'Mostly frontend architecture, but also picked up NestJS on the backend side.',
+          'Three product lines at once: e-commerce, an AI content generator, and an e-learning platform. Frontend architecture, and NestJS services on the backend.',
         highlights: [
           'Set up the frontend structure for all three products from scratch — clear boundaries, shared utilities, zero copy-paste between teams.',
           'Cut API overhead by ~40% and sped up rendering by ~30% with TanStack Query and route-level code splitting.',
           'Built the AI generation UI start to finish: prompt editor, generation history, preview, and export.',
           'Brought Cursor AI into the team workflow — shaved ~20% off delivery time without touching code review standards.',
           'Wrote NestJS services for the backend: REST endpoints, business logic, and data contracts shared with the frontend.',
-          'Did a few technical interviews and helped onboard new devs.',
         ],
       },
     ],
   },
   {
     company: 'Corpsoft',
-    position: '',
+    position: 'Web developer',
     start: 'Apr 2024',
     end: 'Nov 2025',
     projects: [
@@ -136,7 +134,7 @@ export const experience: Job[] = [
   },
   {
     company: 'Memcrab',
-    position: '',
+    position: 'Front-end developer',
     start: 'Feb 2022',
     end: 'Apr 2024',
     projects: [
@@ -155,7 +153,7 @@ export const experience: Job[] = [
   },
   {
     company: 'Progressio agency',
-    position: '',
+    position: 'Front-end developer',
     start: 'Jul 2019',
     end: 'Feb 2022',
     projects: [
@@ -179,10 +177,9 @@ export const skills: SkillGroup[] = [
   {
     title: 'AI Architecture',
     summary:
-      'I write most of my code with AI agents, and I build the system that keeps their output safe to ship. ' +
-      'Agents read a three-level knowledge base and a skill for the task. CI fails on a broken boundary, ' +
-      'a missing translation, or a secret in a log. An agent’s finding gets reproduced before it ships. ' +
-      'The commit, the release, and anything that moves money stay with me.',
+      'Agents work from a three-level knowledge base and a skill for the task. ' +
+      'CI fails on a broken boundary, a missing translation, or a secret in a log. ' +
+      'A finding gets reproduced before it ships.',
     items: [
       'Context hierarchy',
       'AGENTS.md',
@@ -250,19 +247,19 @@ export const projects: Project[] = [
   {
     name: 'Luminar on Web',
     url: 'https://luminar.skylum.com/home',
-    description: 'Luminar in the browser. I worked with WebAssembly and WebGPU in the editor, and set up the shared base that Community runs on.',
+    description: 'Luminar’s photo editor in the browser. I worked on the editor with WebAssembly and WebGPU, and built the shared base Community uses.',
     image: '/projects/luminar-web.webp',
   },
   {
     name: 'ArtGenix',
     url: 'https://art-genix.com',
-    description: 'AI art platform — generative tools, image gallery, and a UI that had to match the creative vibe of the product.',
+    description: 'AI art platform with image generation, text generation, and a showcase. I built the product UI, from the prompt to the gallery.',
     image: '/projects/artgenix.webp',
   },
   {
     name: 'Aivanta',
     url: 'https://aivanta.uk',
-    description: 'AI image and video from a prompt. Image Studio, Video Studio, and a place to keep the results.',
+    description: 'AI image and video generation. I built Image Studio, Video Studio, and the place where results are kept.',
     image: '/projects/aivanta.webp',
   },
   {
