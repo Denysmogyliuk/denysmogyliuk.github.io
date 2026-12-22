@@ -5,10 +5,8 @@ export const profile = {
   greeting: 'Hi, my name is',
   tagline: 'I’m a frontend engineer in love with the Web, electronics, bicycles, and music.',
   intro:
-    'I own products from the first idea to release. At Skylum that is Luminar Community ' +
-    'and print ordering inside Luminar: I bring the implementation ideas, take the decisions, ' +
-    'and stay with the work until it ships — the screen, and the pricing, payments, and APIs behind it. ' +
-    'Community runs in the web editor and the desktop app. Printing takes an order from Luminar to a lab. ' +
+    'I own products from the first idea to release. I bring the implementation ideas, take the decisions, ' +
+    'and stay with the work until it ships — the screen, and the pricing, payments, and APIs when the feature needs them. ' +
     'I write most of the code with AI agents. The merge, the release, and anything that moves money stay with me.',
 } as const
 
@@ -250,13 +248,13 @@ export const projects: Project[] = [
   {
     name: 'Luminar Printing',
     url: 'https://skylum.com/luminar/photo-printing',
-    description: 'Print ordering inside Luminar. I owned it from the product idea to a live lab flow: setup, checkout, country pricing, and payment.',
+    description: 'An order starts in Luminar and ends at a print lab. I owned it from the product idea to a live flow: setup, checkout, country pricing, and payment.',
     image: '/projects/luminar-printing.webp',
   },
   {
     name: 'Luminar Community',
     url: 'https://luminar.skylum.com/community',
-    description: 'Photographers publish before/after photos with the edits that made them. I owned the frontend from the first idea to production, in the web editor and the desktop app.',
+    description: 'Photographers publish before/after photos with the edits that made them, in the web editor and the desktop app. I owned the frontend from the first idea to production.',
     image: '/projects/luminar-community.webp',
   },
   {
