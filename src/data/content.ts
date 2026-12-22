@@ -61,7 +61,7 @@ export const experience: Job[] = [
       // },
       {
         summary:
-          'Luminar in the browser. I worked with WebAssembly, shared memory, and WebGPU, and built the shared base Community runs on.',
+          'Luminar in the browser. I worked with WebAssembly and WebGPU, and built the shared base Community runs on.',
         highlights: [
           'Gave the editor and Community one design system, so the second product could ship without copying the UI.',
           'Fixed sign-in on skylum.com so people land in the editor instead of bouncing back to login.',
@@ -200,7 +200,7 @@ export const skills: SkillGroup[] = [
   { title: 'Messaging', items: ['Iterable'] },
   { title: 'Styling & UI', items: ['Tailwind CSS', 'Bootstrap', 'Material UI'] },
   { title: 'State & Data Layer', items: ['TanStack Query', 'Zustand', 'Redux'] },
-  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization', 'WebAssembly', 'Shared memory', 'WebGPU'] },
+  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization', 'WebAssembly', 'WebGPU'] },
   { title: 'Real-time Systems', items: ['WebSocket', 'WebRTC'] },
   { title: 'Testing', items: ['Jest', 'React Testing Library', 'Playwright'] },
   { title: 'DevOps & Tooling', items: ['Docker', 'CI/CD', 'Vite', 'Webpack'] },
@@ -249,7 +249,7 @@ export const projects: Project[] = [
   {
     name: 'Luminar on Web',
     url: 'https://luminar.skylum.com/home',
-    description: 'Luminar in the browser. I worked with WebAssembly, shared memory, and WebGPU in the editor, and set up the shared base that Community runs on.',
+    description: 'Luminar in the browser. I worked with WebAssembly and WebGPU in the editor, and set up the shared base that Community runs on.',
     image: '/projects/luminar-web.webp',
   },
   {
