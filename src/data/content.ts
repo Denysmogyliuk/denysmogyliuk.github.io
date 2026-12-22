@@ -44,7 +44,7 @@ export const experience: Job[] = [
         summary:
           'Luminar Community. Photographers publish before/after photos with the edits that made them. I owned the frontend from the first idea to the first production accounts in two months.',
         highlights: [
-          'Shipped one product in the web editor, in Luminar Neo on macOS and Windows, and on public pages.',
+          'Delivered one Community frontend embedded in the web editor and Luminar Neo, and exposed as public post URLs.',
           'A shared post is a normal page, so links and previews work outside the app.',
           'Kept the feed usable as it grows, including on Safari.',
         ],
@@ -243,7 +243,7 @@ export const projects: Project[] = [
   {
     name: 'Luminar Community',
     url: 'https://luminar.skylum.com/community',
-    description: 'Photographers publish before/after photos with the edits that made them, in the web editor and the desktop app. I owned the frontend from the first idea to production.',
+    description: 'Photographers publish before/after photos with the edits that made them. The same frontend runs in the web editor and Luminar Neo. I owned it from the first idea to production.',
     image: '/projects/luminar-community.webp',
   },
   {
