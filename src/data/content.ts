@@ -33,7 +33,7 @@ export const experience: Job[] = [
     projects: [
       {
         summary:
-          'Print ordering inside Luminar. I owned it from the working idea to production, frontend and backend. People choose a print, pay, and a lab ships it.',
+          'Print ordering inside Luminar. I owned it from the working idea to production and wrote the frontend and the backend. Checkout runs on Stripe, paid orders go to the print vendor, and order messages go through Iterable.',
         highlights: [
           'Opened print sales in 230+ countries, in 23 languages, with local pricing.',
           'Checkout checks the price before payment, so a wrong amount cannot be charged.',
@@ -237,7 +237,7 @@ export const projects: Project[] = [
   {
     name: 'Luminar Printing',
     url: 'https://skylum.com/luminar/photo-printing',
-    description: 'An order starts in Luminar and ends at a print lab. I owned it from the product idea to a live flow: setup, checkout, country pricing, and payment.',
+    description: 'An order starts in Luminar and ends at a print vendor. I owned it from the product idea to a live flow and wrote the backend: Stripe checkout, the vendor handoff, and Iterable messages.',
     image: '/projects/luminar-printing.webp',
   },
   {
