@@ -33,27 +33,20 @@ export const experience: Job[] = [
     projects: [
       {
         summary:
-          'Photo printing inside Luminar. People pick a shot, set up a poster, canvas, or frame, pay, and a lab prints and ships it. ' +
-          'I owned it from the working idea to production — frontend and backend.',
+          'Print ordering inside Luminar. I owned it from the working idea to production, frontend and backend. People choose a print, pay, and a lab ships it.',
         highlights: [
-          'Shipped catalog, setup, cart, checkout, payment, and order status. Orders go to 230+ countries, in 23 languages, priced in USD and 13 other currencies.',
-          'The backend owns the price. The amount on screen is checked against the charge before payment, and a price that looks wrong stops the sale.',
-          'The lab starts printing within seconds, so an order waits an hour on our side — long enough to cancel. Cancel, refund, and a change of address can’t run while the job is being sent to print.',
-          'Each print order gets its own Stripe customer, so checkout can’t rewrite the tax address on an existing Luminar subscription.',
-          'Catalog open went from 4 requests, one of them 162 KB, to a single ~11 KB response. Previews for 17 photos dropped from ~31s to ~2.6s, made at upload. A 99-photo pay step went from ~5 minutes to one or two requests.',
-          'Wrote most of the code with Claude Code, with 833 frontend tests and 109 backend test files behind it. A project map for the agent, a knowledge base of 96 sections, and CI checks for translations, privacy, and styles kept the speed from costing quality.',
+          'Opened print sales in 230+ countries, in 23 languages, with local pricing.',
+          'Checkout checks the price before payment, so a wrong amount cannot be charged.',
+          'Made the catalog and checkout fast enough to sell: photo previews dropped from about 31 seconds to about 3, and a large order pays in one or two requests.',
         ],
       },
       {
         summary:
-          'Luminar Community — photographers publish before/after photos with the edits that made them, browse a feed, and save work they like. ' +
-          'It runs in the web editor, in Luminar Neo on macOS and Windows, and on public pages. I owned the frontend, from the first idea to the first production accounts in two months.',
+          'Luminar Community. Photographers publish before/after photos with the edits that made them. I owned the frontend from the first idea to the first production accounts in two months.',
         highlights: [
-          'One publish form for the browser and the desktop app, over a versioned bridge. The app uploads the files straight to storage.',
-          'Opening a post updates the address and draws it over the feed, with no round trip. A shared link is still a normal server-rendered page, so Back and link previews keep working.',
-          'Virtualized the feed. On 1,000 posts, DOM nodes went from about 17,500 to 1,600, renderer memory dropped by about a third, and opening a post deep in the list in Safari went from up to a second to ~50ms.',
-          'Safari keeps image requests you scroll past. After nine ways to cancel them failed, photos load in a queue — six at a time, nearest the screen first. A fast flick filled the viewport in 1.3s instead of 4.3s.',
-          'Built with Claude Code and measured by hand. The first fix for Safari’s stuck image requests cancelled them, and that only worked in Chrome. I sent it back, and the queue came out of that. Bugs like the flickering header and the black screen on opening a post I found by using the app myself.',
+          'Shipped one product in the web editor, in Luminar Neo on macOS and Windows, and on public pages.',
+          'A shared post is a normal page, so links and previews work outside the app.',
+          'Kept the feed usable as it grows, including on Safari.',
         ],
       },
       // {
@@ -68,24 +61,18 @@ export const experience: Job[] = [
       // },
       {
         summary:
-          'Luminar in the browser. I worked with WebAssembly, shared memory, and WebGPU in the editor, and set up the shared base under it. Community needed the editor’s design, but the editor’s isolation headers can’t host a second app. I set up a monorepo and extracted the design system.',
+          'Luminar in the browser. I worked with WebAssembly, shared memory, and WebGPU, and built the shared base Community runs on.',
         highlights: [
-          'Worked with WebAssembly, shared memory, and WebGPU in the browser editor.',
-          'Moved 1,437 files into the editor app in one commit, history intact, dependency versions unchanged. CI fails if a merge puts files back where they were.',
-          'Pulled 40 components, 161 icons, and the design tokens into a shared package. UI that knows about the editor stayed in the editor. Lint rules keep the package and the apps on their own side of the line.',
-          'Shared the side navigation and the 23-language catalog. Community writes translation keys only in its own section.',
-          'Split one ~24,000-line doc into a three-level knowledge base the team writes in. Indexes are generated, and CI checks the links. Agents read the section they need instead of the whole document.',
-          'Sign-in on skylum.com stays on the page — email, registration, and social login, including a version for Webflow. After sign-up, social login, or email confirmation, people bounced between the editor and sign-in. Those three paths now set the session cookie the editor expects.',
+          'Gave the editor and Community one design system, so the second product could ship without copying the UI.',
+          'Fixed sign-in on skylum.com so people land in the editor instead of bouncing back to login.',
         ],
       },
       {
         summary:
-          'How I work with AI. Most of my code is written with Claude Code. The decisions, the checks, and the responsibility for the result stay with me.',
+          'Most of the code is written with AI agents. I own the decisions, the release, and anything that moves money.',
         highlights: [
-          'A project map and rules the agent reads before every task: AGENTS.md in the editor repo, CLAUDE.md in printing. One source of rules for people and agents.',
-          'My own skills for repeated work: implementing a screen from Figma with exact values from the mockup, reviewing frontend changes, and reviewing with several agents in different roles.',
-          'An agent’s finding is a hypothesis. Anything serious gets reproduced before it is fixed. The design system went through at least three review rounds, and each one found real problems.',
-          'Commits, pushes, releases, and anything that moves money happen only on my decision.',
+          'Agents work from the project rules and the knowledge base.',
+          'A finding gets reproduced before it ships. Merge and release stay with me.',
         ],
       },
     ],
