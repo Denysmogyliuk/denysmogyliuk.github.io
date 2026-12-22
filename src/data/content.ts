@@ -27,7 +27,7 @@ export type Job = {
 export const experience: Job[] = [
   {
     company: 'Skylum',
-    position: 'Frontend engineer',
+    position: 'Product engineer',
     start: 'Jun 2026',
     end: 'Present',
     projects: [
