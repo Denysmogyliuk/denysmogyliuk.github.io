@@ -5,11 +5,12 @@ export const profile = {
   greeting: 'Hi, my name is',
   tagline: 'I’m a frontend engineer in love with the Web, electronics, bicycles, and music.',
   intro:
-    'I build and ship frontend for products used by 10M+ people every day. Across ' +
-    'ecommerce, AI tooling, and education platforms, I’ve architected React systems ' +
-    'from scratch — modular enough that any developer can jump in without lengthy ' +
-    'onboarding. Lately I\'ve been writing backend too: NestJS, PostgreSQL, S3 — ' +
-    'enough to own a feature end to end. I move fast, but never at the cost of long-term code quality.',
+    'I build and ship frontend for products used by 10M+ people every day. Right now ' +
+    'that’s Skylum: in-browser photo AI, print ordering inside Luminar, and a photographer ' +
+    'community that runs in the web editor and the desktop app. When a feature needs an owner ' +
+    'past the screen, I take the backend too — pricing, payments, and the APIs behind them. ' +
+    'I write most of the code with AI agents and own every decision and every merge. ' +
+    'I move fast, but never at the cost of long-term code quality.',
 } as const
 
 export type ExperienceProject = {
@@ -27,10 +28,74 @@ export type Job = {
 
 export const experience: Job[] = [
   {
+    company: 'Skylum',
+    position: 'Frontend engineer',
+    start: 'Jun 2026',
+    end: 'Present',
+    projects: [
+      {
+        summary:
+          'Photo printing inside Luminar. People pick a shot, set up a poster, canvas, or frame, pay, and a lab prints and ships it. ' +
+          'I joined a working prototype and took the order flow to production — frontend and backend.',
+        highlights: [
+          'Shipped catalog, setup, cart, checkout, payment, and order status. Orders go to 230+ countries, in 23 languages, priced in USD and 13 other currencies.',
+          'The backend owns the price. The amount on screen is checked against the charge before payment, and a price that looks wrong stops the sale.',
+          'The lab starts printing within seconds, so an order waits an hour on our side — long enough to cancel. Cancel, refund, and a change of address can’t run while the job is being sent to print.',
+          'Each print order gets its own Stripe customer, so checkout can’t rewrite the tax address on an existing Luminar subscription.',
+          'Catalog open went from 4 requests, one of them 162 KB, to a single ~11 KB response. Previews for 17 photos dropped from ~31s to ~2.6s, made at upload. A 99-photo pay step went from ~5 minutes to one or two requests.',
+          'Wrote most of the code with Claude Code, with 833 frontend tests and 109 backend test files behind it. A project map for the agent, a knowledge base of 96 sections, and CI checks for translations, privacy, and styles kept the speed from costing quality.',
+        ],
+      },
+      {
+        summary:
+          'Luminar Community — photographers publish before/after photos with the edits that made them, browse a feed, and save work they like. ' +
+          'It runs in the web editor, in Luminar Neo on macOS and Windows, and on public pages. I was the main frontend, from the app shell to the first production accounts in two months.',
+        highlights: [
+          'One publish form for the browser and the desktop app, over a versioned bridge. The app uploads the files straight to storage.',
+          'Opening a post updates the address and draws it over the feed, with no round trip. A shared link is still a normal server-rendered page, so Back and link previews keep working.',
+          'Virtualized the feed. On 1,000 posts, DOM nodes went from about 17,500 to 1,600, renderer memory dropped by about a third, and opening a post deep in the list in Safari went from up to a second to ~50ms.',
+          'Safari keeps image requests you scroll past. After nine ways to cancel them failed, photos load in a queue — six at a time, nearest the screen first. A fast flick filled the viewport in 1.3s instead of 4.3s.',
+          'Built with Claude Code and measured by hand. The first fix for Safari’s stuck image requests cancelled them, and that only worked in Chrome. I sent it back, and the queue came out of that. Bugs like the flickering header and the black screen on opening a post I found by using the app myself.',
+        ],
+      },
+      {
+        summary:
+          'Enhance AI on skylum.com. A visitor drops in a photo, a model improves it on their own device, and they compare before and after. The photo stays on the device.',
+        highlights: [
+          'Took a finished WebAssembly build and made it the product: loading, a worker, memory, saved results, errors, and the page around it.',
+          'Threaded WASM only runs on an isolated page, and those headers break the rest of the marketing site. Processing lives on its own page, with no third-party scripts — the same path in every browser.',
+          'On iPhone the tab died with no error. The engine reserves about 1 GB, and a second full-size render finished it off. iOS gets a smaller size and one lighter pass, and a mark set before the risky work reports the crash if the tab never comes back.',
+          'A short-lived token ties the result to the person who uploaded it, so signing in on a shared computer shows their photo.',
+        ],
+      },
+      {
+        summary:
+          'Luminar in the browser, and the shared base under it. Community needed the editor’s design, but the editor’s isolation headers can’t host a second app. I set up a monorepo and extracted the design system.',
+        highlights: [
+          'Moved 1,437 files into the editor app in one commit, history intact, dependency versions unchanged. CI fails if a merge puts files back where they were.',
+          'Pulled 40 components, 161 icons, and the design tokens into a shared package. UI that knows about the editor stayed in the editor. Lint rules keep the package and the apps on their own side of the line.',
+          'Shared the side navigation and the 23-language catalog. Community writes translation keys only in its own section.',
+          'Split one ~24,000-line doc into a three-level knowledge base the team writes in. Indexes are generated, and CI checks the links. Agents read the section they need instead of the whole document.',
+          'Sign-in on skylum.com stays on the page — email, registration, and social login, including a version for Webflow. After sign-up, social login, or email confirmation, people bounced between the editor and sign-in. Those three paths now set the session cookie the editor expects.',
+        ],
+      },
+      {
+        summary:
+          'How I work with AI. Most of my code is written with Claude Code. The decisions, the checks, and the responsibility for the result stay with me.',
+        highlights: [
+          'A project map and rules the agent reads before every task: AGENTS.md in the editor repo, CLAUDE.md in printing. One source of rules for people and agents.',
+          'My own skills for repeated work: implementing a screen from Figma with exact values from the mockup, reviewing frontend changes, and reviewing with several agents in different roles.',
+          'An agent’s finding is a hypothesis. Anything serious gets reproduced before it is fixed. The design system went through at least three review rounds, and each one found real problems.',
+          'Commits, pushes, releases, and anything that moves money happen only on my decision.',
+        ],
+      },
+    ],
+  },
+  {
     company: 'Niko Technologies',
     position: '',
     start: 'Nov 2025',
-    end: 'Present',
+    end: 'Jun 2026',
     projects: [
       {
         summary:
@@ -122,18 +187,37 @@ export const experience: Job[] = [
   },
 ]
 
-export type SkillGroup = { title: string; items: string[] }
+export type SkillGroup = { title: string; summary?: string; items: string[] }
 
 export const skills: SkillGroup[] = [
+  {
+    title: 'AI Architecture',
+    summary:
+      'I write most of my code with AI agents, and I build the system that keeps their output safe to ship. ' +
+      'Agents read a three-level knowledge base and a skill for the task. CI fails on a broken boundary, ' +
+      'a missing translation, or a secret in a log. An agent’s finding gets reproduced before it ships. ' +
+      'The commit, the release, and anything that moves money stay with me.',
+    items: [
+      'Context hierarchy',
+      'AGENTS.md',
+      'Agent skills',
+      'Multi-agent review',
+      'CI quality gates',
+      'Human merge gates',
+      'Claude Code',
+      'Cursor',
+      'MCP',
+    ],
+  },
   { title: 'Frontend Architecture', items: ['React', 'Next.js', 'TypeScript', 'JavaScript (ES6+)'] },
-  { title: 'Backend', items: ['NestJS', 'PostgreSQL', 'AWS S3', 'REST API'] },
+  { title: 'Backend', items: ['NestJS', 'Medusa', 'PostgreSQL', 'Railway', 'AWS S3', 'REST API', 'Stripe'] },
+  { title: 'Messaging', items: ['Iterable'] },
   { title: 'Styling & UI', items: ['Tailwind CSS', 'Bootstrap', 'Material UI'] },
   { title: 'State & Data Layer', items: ['TanStack Query', 'Zustand', 'Redux'] },
-  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization'] },
+  { title: 'Performance & Scalability', items: ['SSR', 'Code Splitting', 'Rendering Optimization', 'WebAssembly'] },
   { title: 'Real-time Systems', items: ['WebSocket', 'WebRTC'] },
   { title: 'Testing', items: ['Jest', 'React Testing Library', 'Playwright'] },
   { title: 'DevOps & Tooling', items: ['Docker', 'CI/CD', 'Vite', 'Webpack'] },
-  { title: 'AI Engineering', items: ['Cursor', 'Claude Code', 'Agent Skills & Rules', 'MCP', 'Team AI Workflows'] },
 ]
 
 export const languages = ['English — Upper-Intermediate (B2)']
@@ -165,28 +249,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: 'Megasport',
-    url: 'https://megasport.ua',
-    description: 'Ukraine\'s biggest sports retailer. Built the catalog, filtering, and checkout flows — a lot of moving parts under high traffic.',
-    image: '/projects/megasport.webp',
+    name: 'Luminar Printing',
+    url: 'https://skylum.com/luminar/photo-printing',
+    description: 'Lab prints ordered from inside Luminar. I owned checkout, country pricing, and the path from payment to the print lab.',
+    image: '/projects/luminar-printing.webp',
   },
   {
-    name: 'Aivanta',
-    url: 'https://aivanta.uk',
-    description: 'Tech company site with interactive product demos and a heavy focus on motion and visual polish.',
-    image: '/projects/aivanta.webp',
+    name: 'Luminar Community',
+    url: 'https://luminar.skylum.com/community',
+    description: 'Photographers publish before/after photos with the edits that made them. I was the main frontend, from the feed to the public pages.',
+    image: '/projects/luminar-community.webp',
   },
   {
-    name: 'OlaLingo',
-    url: 'https://www.olalingo.com/en',
-    description: 'Online language school with live classes from native speakers. Built the scheduling flow and the e-learning platform.',
-    image: '/projects/olalingo.webp',
-  },
-  {
-    name: 'Peak Gear',
-    url: 'https://peak-gear.com',
-    description: 'Outdoor gear store. Clean catalog, solid filtering, and a checkout that doesn\'t get in the way.',
-    image: '/projects/peak-gear.webp',
+    name: 'Luminar on Web',
+    url: 'https://skylum.com/luminar-web',
+    description: 'Luminar in the browser. I set up the shared base and the editor shell that Community runs on.',
+    image: '/projects/luminar-web.webp',
   },
   {
     name: 'ArtGenix',
@@ -195,71 +273,101 @@ export const projects: Project[] = [
     image: '/projects/artgenix.webp',
   },
   {
-    name: 'Thrive Store',
-    url: 'https://thrivestore.co.uk',
-    description: 'UK health & wellness store. Product pages, cart, and payments — kept the UX clean and conversion-focused.',
-    image: '/projects/thrive-store.webp',
+    name: 'Aivanta',
+    url: 'https://aivanta.uk',
+    description: 'AI image and video from a prompt. Image Studio, Video Studio, and a place to keep the results.',
+    image: '/projects/aivanta.webp',
   },
   {
-    name: 'Learn IT Hub',
-    url: 'https://learnithub.uk',
-    description: 'IT course platform from the UK. Course catalog, progress tracking, and an interface that doesn\'t feel like a textbook.',
-    image: '/projects/learn-it-hub.webp',
+    name: 'Megasport',
+    url: 'https://megasport.ua',
+    description: 'Ukraine\'s biggest sports retailer. Built the catalog, filtering, and checkout flows — a lot of moving parts under high traffic.',
+    image: '/projects/megasport.webp',
   },
   {
-    name: 'Boxelio',
-    url: 'https://boxelio.com',
-    description: 'Subscription box service. The fun part was the product discovery flow — had to feel engaging, not just functional.',
-    image: '/projects/boxelio.webp',
+    name: 'OlaLingo',
+    url: 'https://www.olalingo.com/en',
+    description: 'Online language school with live classes from native speakers. Built the scheduling flow and the e-learning platform.',
+    image: '/projects/olalingo.webp',
   },
-  {
-    name: 'Readiverses',
-    url: 'https://readiverses.com',
-    description: 'Reading platform with a focus on keeping things readable and out of the way. Accessibility was a real priority here.',
-    image: '/projects/readiverses.webp',
-  },
-  {
-    name: 'Softora',
-    url: 'https://softora.eu',
-    description: 'Software company site for the EU market. Straightforward design, clear service pages, nothing unnecessary.',
-    image: '/projects/softora.webp',
-  },
-  {
-    name: 'Echo Gold',
-    url: 'https://echo-gold.com',
-    description: 'Gold & jewelry store where the design had to carry the premium feel. Product presentation was the main challenge.',
-    image: '/projects/echo-gold.webp',
-  },
-  {
-    name: 'Trek Supplies',
-    url: 'https://treksupplies.com',
-    description: 'Adventure gear store built for people who actually go outside. Fast filtering, no checkout friction.',
-    image: '/projects/trek-supplies.webp',
-  },
-  {
-    name: 'Inspire',
-    url: 'https://ai-inspire.com',
-    description: 'AI inspiration tool — helps creatives get unstuck. Built around fast, low-friction idea discovery.',
-    image: '/projects/inspire.webp',
-  },
-  {
-    name: 'Jubiva',
-    url: 'https://jubiva.com',
-    description: 'General e-commerce store. Dynamic catalog with a smooth browsing experience and a clean cart flow.',
-    image: '/projects/jubiva.webp',
-  },
-  {
-    name: 'The Cardix',
-    url: 'https://thecardix.com',
-    description: 'Digital card builder with customizable templates. The editor had to be simple enough for non-technical users.',
-    image: '/projects/the-cardix.webp',
-  },
-  {
-    name: 'Sportive Stores',
-    url: 'https://sportivestores.com',
-    description: 'Multi-brand sports retail — lots of products, lots of filters, lots of edge cases. Kept the catalog fast and searchable.',
-    image: '/projects/sportive-stores.webp',
-  },
+  // {
+  //   name: 'Enhance AI',
+  //   url: 'https://skylum.com/luminar/enhance-ai',
+  //   description: 'In-browser photo enhancer on skylum.com. The picture stays on the device — WebAssembly, a before/after compare, and the page around it.',
+  //   image: '/projects/enhance-ai.webp',
+  // },
+  // {
+  //   name: 'Peak Gear',
+  //   url: 'https://peak-gear.com',
+  //   description: 'Outdoor gear store. Clean catalog, solid filtering, and a checkout that doesn\'t get in the way.',
+  //   image: '/projects/peak-gear.webp',
+  // },
+  // {
+  //   name: 'Thrive Store',
+  //   url: 'https://thrivestore.co.uk',
+  //   description: 'UK health & wellness store. Product pages, cart, and payments — kept the UX clean and conversion-focused.',
+  //   image: '/projects/thrive-store.webp',
+  // },
+  // {
+  //   name: 'Learn IT Hub',
+  //   url: 'https://learnithub.uk',
+  //   description: 'IT course platform from the UK. Course catalog, progress tracking, and an interface that doesn\'t feel like a textbook.',
+  //   image: '/projects/learn-it-hub.webp',
+  // },
+  // {
+  //   name: 'Boxelio',
+  //   url: 'https://boxelio.com',
+  //   description: 'Subscription box service. The fun part was the product discovery flow — had to feel engaging, not just functional.',
+  //   image: '/projects/boxelio.webp',
+  // },
+  // {
+  //   name: 'Readiverses',
+  //   url: 'https://readiverses.com',
+  //   description: 'Reading platform with a focus on keeping things readable and out of the way. Accessibility was a real priority here.',
+  //   image: '/projects/readiverses.webp',
+  // },
+  // {
+  //   name: 'Softora',
+  //   url: 'https://softora.eu',
+  //   description: 'Software company site for the EU market. Straightforward design, clear service pages, nothing unnecessary.',
+  //   image: '/projects/softora.webp',
+  // },
+  // {
+  //   name: 'Echo Gold',
+  //   url: 'https://echo-gold.com',
+  //   description: 'Gold & jewelry store where the design had to carry the premium feel. Product presentation was the main challenge.',
+  //   image: '/projects/echo-gold.webp',
+  // },
+  // {
+  //   name: 'Trek Supplies',
+  //   url: 'https://treksupplies.com',
+  //   description: 'Adventure gear store built for people who actually go outside. Fast filtering, no checkout friction.',
+  //   image: '/projects/trek-supplies.webp',
+  // },
+  // {
+  //   name: 'Inspire',
+  //   url: 'https://ai-inspire.com',
+  //   description: 'AI inspiration tool — helps creatives get unstuck. Built around fast, low-friction idea discovery.',
+  //   image: '/projects/inspire.webp',
+  // },
+  // {
+  //   name: 'Jubiva',
+  //   url: 'https://jubiva.com',
+  //   description: 'General e-commerce store. Dynamic catalog with a smooth browsing experience and a clean cart flow.',
+  //   image: '/projects/jubiva.webp',
+  // },
+  // {
+  //   name: 'The Cardix',
+  //   url: 'https://thecardix.com',
+  //   description: 'Digital card builder with customizable templates. The editor had to be simple enough for non-technical users.',
+  //   image: '/projects/the-cardix.webp',
+  // },
+  // {
+  //   name: 'Sportive Stores',
+  //   url: 'https://sportivestores.com',
+  //   description: 'Multi-brand sports retail — lots of products, lots of filters, lots of edge cases. Kept the catalog fast and searchable.',
+  //   image: '/projects/sportive-stores.webp',
+  // },
 ]
 
 export const resumeUrl = '/Denys-Mogyliuk-CV.pdf'

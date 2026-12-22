@@ -28,13 +28,9 @@ export function Contact() {
     <section
       className={styles.contact}
       id="contact"
-      aria-labelledby="contact-heading"
+      aria-label="Contact"
       data-reveal
     >
-      <p className={styles.lead} id="contact-heading">
-        Open to interesting frontend challenges. Let’s talk.
-      </p>
-
       <div className={styles.columns}>
         <ContactColumn title="Links" alignment="left">
           <li>

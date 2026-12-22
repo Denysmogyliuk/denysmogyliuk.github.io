@@ -7,8 +7,9 @@ export function Skills() {
     <Section id="skills" title="Skills">
       <div className={styles.grid}>
         {skills.map((group) => (
-          <div className={styles.group} key={group.title}>
+          <div className={group.summary ? styles.featured : styles.group} key={group.title}>
             <h3 className={styles.groupTitle}>{group.title}</h3>
+            {group.summary && <p className={styles.summary}>{group.summary}</p>}
             <ul className={styles.tags}>
               {group.items.map((skill) => (
                 <li className={styles.tag} key={skill}>
